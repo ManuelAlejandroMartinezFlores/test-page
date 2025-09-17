@@ -1,0 +1,11 @@
+en:
+  languageName: 'English'
+  title: 'Manuel Alejandro Martínez Flores'
+  weight: 1
+  contentDir: 'content/en'
+
+es:
+  languageName: 'Español'
+  title: 'Manuel Alejandro Martínez Flores'
+  weight: 2
+  contentDir: 'content/es'

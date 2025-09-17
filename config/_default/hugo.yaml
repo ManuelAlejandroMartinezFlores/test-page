@@ -1,0 +1,31 @@
+# Site settings
+baseURL: 'https://manuelalejandro-martinezflores.com/'
+title: 'Manuel Alejandro Martínez Flores'
+copyright: '© {2025} Manuel Alejandro Martínez Flores'
+
+# Language settings
+defaultContentLanguage: 'en'
+hasCJKLanguage: false
+defaultContentLanguageInSubdir: false
+
+# Enable emoji
+enableEmoji: true
+
+# Markup settings
+markup:
+  highlight:
+    noClasses: false
+
+# Services
+services:
+  twitter: ''
+
+# Sitemap settings
+sitemap:
+  changefreq: weekly
+  filename: sitemap.xml
+  priority: 0.5
+
+# Output formats
+outputs:
+  home: ['HTML', 'RSS', 'JSON']
